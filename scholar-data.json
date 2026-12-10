@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-05T15:19:05.944816+00:00",
+  "fetched_at": "2026-12-10T22:06:12.179411+00:00",
   "author": "Camillo Quattrocchi",
-  "citations": 98,
+  "citations": 100,
   "hindex": 5,
   "i10index": 3,
   "publications": [
@@ -10,7 +10,7 @@
       "year": "2026",
       "venue": "arXiv preprint",
       "authors": "",
-      "cited_by": 3,
+      "cited_by": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=z1LNVfMAAAAJ:UebtZRa9Y70C"
     },
     {
@@ -26,7 +26,7 @@
       "year": "2025",
       "venue": "European Conference on Computer Vision",
       "authors": "",
-      "cited_by": 32,
+      "cited_by": 33,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=z1LNVfMAAAAJ:_FxGoFyzp5QC"
     },
     {
